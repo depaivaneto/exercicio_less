@@ -1,0 +1,14 @@
+{
+  "name": "exercicio-grunt",
+  "version": "1.0.0",
+  "description": "Exercício EBAC: compilação de LESS e compressão de JavaScript com Grunt",
+  "main": "Gruntfile.js",
+  "scripts": {
+    "build": "grunt"
+  },
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-uglify": "^5.2.2"
+  }
+}

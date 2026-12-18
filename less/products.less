@@ -1,0 +1,36 @@
+// Seção e lista de produtos
+section {
+    padding: @spacing-section 0;
+}
+
+.products {
+    margin-top: 40px;
+    display: grid;
+    // Escaping: mantém a expressão CSS literal durante a compilação do LESS.
+    grid-template-columns: ~"repeat(3, 32.66%)";
+    column-gap: 1%;
+    row-gap: 4%;
+    width: 100%;
+}
+
+.product-item {
+    img {
+        width: 100%;
+        border-radius: 16px;
+    }
+}
+
+.product-button {
+    display: block;
+    background-color: @colors[button];
+    color: @colors[white];
+    text-align: center;
+    padding: @spacing-small 0;
+    border-radius: 8px;
+    margin-top: @spacing-small;
+    text-decoration: none;
+
+    &:hover {
+        background-color: @colors[button-hover];
+    }
+}
